@@ -1,0 +1,7 @@
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\CalculadoraWeb.exe
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\appsettings.json
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\CalculadoraWeb.dll
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\CalculadoraWeb.deps.json
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\CalculadoraWeb.runtimeconfig.json
+D:\Projetos_code\CalculadoraWeb\CalculadoraWeb\obj\Release\net8.0\PubTmp\Out\CalculadoraWeb.pdb

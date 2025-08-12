@@ -1,0 +1,73 @@
+﻿@page
+@model CalculadoraWeb.Pages.IndexModel
+
+<!-- Carrega o Tailwind CSS para o estilo responsivo -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+        theme: {
+            extend: {
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+            }
+        }
+    }
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+</style>
+
+<div class="flex items-center justify-center min-h-screen bg-gray-100 p-4">
+    <div class="bg-white p-6 md:p-8 rounded-xl shadow-2xl w-full max-w-sm">
+        <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">Calculadora</h1>
+
+        <!-- Formulário que envia os dados para o método OnPost no C# -->
+        <form method="post" class="space-y-4">
+            <div>
+                <label for="Numero1" class="block text-sm font-medium text-gray-700">Primeiro Número</label>
+                <input type="number" asp-for="Numero1" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2.5 bg-gray-50 focus:border-indigo-500 focus:ring-indigo-500 transition-colors" step="any" required />
+            </div>
+
+            <div>
+                <label for="Numero2" class="block text-sm font-medium text-gray-700">Segundo Número</label>
+                <input type="number" asp-for="Numero2" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2.5 bg-gray-50 focus:border-indigo-500 focus:ring-indigo-500 transition-colors" step="any" required />
+            </div>
+
+            <div>
+                <label for="Operacao" class="block text-sm font-medium text-gray-700">Operação</label>
+                <select asp-for="Operacao" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-2.5 bg-gray-50 focus:border-indigo-500 focus:ring-indigo-500 transition-colors">
+                    <option value="+">Adição (+)</option>
+                    <option value="-">Subtração (-)</option>
+                    <option value="*">Multiplicação (*)</option>
+                    <option value="/">Divisão (/)</option>
+                </select>
+            </div>
+
+            <!-- Botão de submissão do formulário -->
+            <button type="submit" class="w-full bg-indigo-600 text-white py-3 rounded-md font-semibold text-lg shadow-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-transform duration-200 ease-in-out transform hover:scale-105">
+                Calcular
+            </button>
+        </form>
+
+        <!-- Se houver uma mensagem de erro, exibe-a aqui -->
+        @if (!string.IsNullOrEmpty(Model.MensagemErro))
+        {
+            <div class="mt-4 p-4 text-center bg-red-100 text-red-700 rounded-md shadow-inner">
+                <p>@Model.MensagemErro</p>
+            </div>
+        }
+
+        <!-- Exibe o resultado da operação -->
+        <div class="mt-6">
+            <div class="p-4 bg-gray-200 rounded-md text-center">
+                <span class="text-gray-600 font-medium">Resultado:</span>
+                <span class="text-2xl font-bold text-gray-800 ml-2">@Model.Resultado</span>
+            </div>
+        </div>
+    </div>
+</div>
